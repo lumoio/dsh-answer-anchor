@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Answer anchor",
+    "description": "Returns the Web Chat to the opening row of the latest turn once its answer finishes, so the question and answer are visible together. Browser-only: no network requests, stored data or settings."
+  }
+}

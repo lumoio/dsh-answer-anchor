@@ -1,0 +1,16 @@
+# Dependencies and package-manager output
+node_modules/
+.pnpm-store/
+
+# Local secrets and machine-specific configuration
+.env
+.env.*
+.npmrc
+
+# Logs, coverage, caches and editor/OS files
+*.log
+coverage/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

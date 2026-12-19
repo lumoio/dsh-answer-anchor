@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="aa-title aa-desc">
+  <title id="aa-title">dsh-answer-anchor</title>
+  <desc id="aa-desc">An upward arrow on a teal-to-blue rounded square, returning to the start of an answer.</desc>
+  <defs>
+    <linearGradient id="aa-bg" x1="6" y1="5" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="15" fill="url(#aa-bg)"/>
+  <path d="M32 46V20M20 32l12-12 12 12" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="50.5" r="2.25" fill="#ffffff" fill-opacity=".9"/>
+</svg>

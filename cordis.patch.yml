@@ -1,0 +1,9 @@
+# dsh-answer-anchor bundle patch
+#
+# A single row: the Host half is an empty plugin whose only job is to make the
+# package part of the loader tree, so the package's `dsh.client` half gets
+# scanned and served to the browser. The row id doubles as the client module's
+# activation id — keep it stable.
+- insert:
+    - id: answer-anchor
+      name: dsh-answer-anchor

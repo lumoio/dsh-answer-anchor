@@ -1,0 +1,60 @@
+{
+  "name": "dsh-answer-anchor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Scrolls the Web Chat to the opening row of the latest turn when an answer finishes, so the question and answer are visible together.",
+  "license": "MIT",
+  "author": "lumoio (https://github.com/lumoio)",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "chat",
+    "scroll",
+    "ux"
+  ],
+  "homepage": "https://github.com/lumoio/dsh-answer-anchor#readme",
+  "bugs": {
+    "url": "https://github.com/lumoio/dsh-answer-anchor/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lumoio/dsh-answer-anchor.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "locale/*.json",
+    "icon.svg",
+    "assets/icon-180.png"
+  ],
+  "scripts": {
+    "test": "node --test test/manifest.test.mjs"
+  },
+  "engines": {
+    "node": ">=18",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
